@@ -1,5 +1,6 @@
 import { Facebook, Instagram, Mail, MapPin, Phone } from "lucide-react";
 import { LotusOutline } from "./lotus-mark";
+import paretoLogo from "@/assets/pareto-systems.png.asset.json";
 
 const NAV = [
   { label: "Home", href: "/" },
@@ -142,6 +143,24 @@ export function SiteFooter() {
               Datenschutz
             </a>
           </div>
+        </div>
+        <div className="mt-12 flex flex-col items-center gap-3 text-bone-muted/80">
+          <p className="font-sans text-[0.65rem] uppercase">
+            DIGITAL EXPIERIENCE BY
+          </p>
+          <a
+            href="https://www.pareto-systems.de"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Pareto Systems"
+            className="block text-bone-muted/80 transition-colors hover:text-clay"
+          >
+            <span
+              aria-hidden="true"
+              className="block h-[46px] w-[122px] bg-current [mask-size:contain] [mask-repeat:no-repeat] [mask-position:center]"
+              style={{ maskImage: `url(${paretoLogo.url})` }}
+            />
+          </a>
         </div>
       </div>
     </footer>
