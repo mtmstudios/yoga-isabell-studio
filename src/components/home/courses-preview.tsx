@@ -5,6 +5,7 @@ import { DisplayHeading } from "@/components/display-heading";
 import { CTA } from "@/components/cta";
 import { Photo } from "@/components/photo";
 import { ArrowUpRight } from "lucide-react";
+import yogaPilates from "@/assets/yoga-pilates.jpeg.asset.json";
 
 type Course = {
   name: string;
@@ -72,6 +73,15 @@ const COURSES: Course[] = [
     alt: "Sanfte Yoga-Dehnung im Morgenlicht",
     grid: "md:col-span-4",
     aspect: "aspect-[4/5]",
+  },
+  {
+    name: "Yoga & Pilates",
+    blurb: "Die Kraft des Pilates trifft auf die Weite des Yoga – stärkend, dehnend, entspannend.",
+    time: "1. Mo im Monat · 19:00 – 20:15",
+    photo: yogaPilates.url,
+    alt: "Isabell im seitlichen Unterarmstütz auf der Yogamatte",
+    grid: "md:col-span-12",
+    aspect: "aspect-[4/3] md:aspect-[21/9]",
   },
 ];
 

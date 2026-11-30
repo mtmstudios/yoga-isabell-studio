@@ -25,7 +25,7 @@ const COURSES = [
     slug: "yoga-pilates",
     name: "Yoga & Pilates",
     description: "Kräftigende Pilates-Elemente und dehnende, entspannende Yoga-Übungen — jeden 1. Montag im Monat, 19:00–20:15 Uhr.",
-    path: "/kurse/yoga-pilates",
+    path: "/kursplan",
   },
   {
     slug: "soundbath",

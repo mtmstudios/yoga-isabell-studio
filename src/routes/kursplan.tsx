@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import yogaPilates from "@/assets/yoga-pilates.jpeg.asset.json";
 import { useState } from "react";
 import { PageHeader } from "@/components/page-header";
 import { Section } from "@/components/section";
@@ -72,6 +73,7 @@ const SCHEDULE: Slot[] = [
   { day: "Mittwoch", time: "20:00 – 21:15", name: "Vinyasa Yoga für Anfänger", teacher: "Isabell" },
   { day: "Donnerstag", time: "18:00 – 19:15", name: "Yoga Flow am Abend", teacher: "Stephie" },
   { day: "Donnerstag", time: "18:00 – 19:15", name: "Yin Yoga", teacher: "Stephie", note: "1. + 3. Do im Monat" },
+  { day: "Montag", time: "19:00 – 20:15", name: "Yoga & Pilates", teacher: "Isabell", note: "1. Mo im Monat" },
   { day: "Freitag", time: "9:30 – 10:45", name: "Yoga Sanft", teacher: "Isabell" },
 ];
 
@@ -118,6 +120,12 @@ const COURSES: Course[] = [
     badge: "Fr · 9:30 – 10:45",
     photo: "/images/pose-1.jpg",
     text: "Für alle, die ein sanftes Yoga mögen, auch für Anfänger:innen geeignet. Hier lernst Du die Grundlagen der Asanas, Atemübungen, leichte Flows und natürlich Entspannung. Für alle Level geeignet.",
+  },
+  {
+    name: "Yoga & Pilates",
+    badge: "1. Mo im Monat · 19:00 – 20:15",
+    photo: yogaPilates.url,
+    text: "Hier verbinden sich die kräftigenden Elemente des Pilates mit den dehnenden, entspannenden Übungen des Yoga. Du stärkst Deine Mitte, richtest Dich auf und spürst, wie Kraft und Beweglichkeit Hand in Hand gehen – für ein Gefühl von Stärke und tiefer Entspannung zugleich.",
   },
 ];
 
