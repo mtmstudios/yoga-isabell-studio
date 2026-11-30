@@ -92,6 +92,12 @@ const COURSES: Course[] = [
     text: "Im Rückenyoga werden Kraft, Beweglichkeit und innere Balance verbunden. Mit sanften und kraftvollen Asanas werden Rückenmuskulatur und Körpermitte gestärkt und Verspannungen gelöst. Für Anfänger:innen geeignet.",
   },
   {
+    name: "Yoga & Pilates",
+    badge: "1. Mo im Monat · 19:00 – 20:15",
+    photo: yogaPilates.url,
+    text: "Hier verbinden sich die kräftigenden Elemente des Pilates mit den dehnenden, entspannenden Übungen des Yoga. Du stärkst Deine Mitte, richtest Dich auf und spürst, wie Kraft und Beweglichkeit Hand in Hand gehen – für ein Gefühl von Stärke und tiefer Entspannung zugleich.",
+  },
+  {
     name: "Vinyasa Yoga für Fortgeschrittene",
     badge: "Mi · 18:30 – 19:45",
     photo: "/images/isabell-warrior.jpg",
@@ -120,12 +126,6 @@ const COURSES: Course[] = [
     badge: "Fr · 9:30 – 10:45",
     photo: "/images/pose-1.jpg",
     text: "Für alle, die ein sanftes Yoga mögen, auch für Anfänger:innen geeignet. Hier lernst Du die Grundlagen der Asanas, Atemübungen, leichte Flows und natürlich Entspannung. Für alle Level geeignet.",
-  },
-  {
-    name: "Yoga & Pilates",
-    badge: "1. Mo im Monat · 19:00 – 20:15",
-    photo: yogaPilates.url,
-    text: "Hier verbinden sich die kräftigenden Elemente des Pilates mit den dehnenden, entspannenden Übungen des Yoga. Du stärkst Deine Mitte, richtest Dich auf und spürst, wie Kraft und Beweglichkeit Hand in Hand gehen – für ein Gefühl von Stärke und tiefer Entspannung zugleich.",
   },
 ];
 
