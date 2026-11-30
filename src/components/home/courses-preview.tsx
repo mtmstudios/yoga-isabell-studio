@@ -39,13 +39,22 @@ const COURSES: Course[] = [
     aspect: "aspect-[5/4]",
   },
   {
+    name: "Yoga & Pilates",
+    blurb: "Die Kraft des Pilates trifft auf die Weite des Yoga – stärkend, dehnend, entspannend.",
+    time: "1. Mo im Monat · 19:00 – 20:15",
+    photo: yogaPilates.url,
+    alt: "Isabell im seitlichen Unterarmstütz auf der Yogamatte",
+    grid: "md:col-span-5",
+    aspect: "aspect-[5/4]",
+  },
+  {
     name: "Vinyasa Yoga für Anfänger",
     blurb: "Sanft eintauchen in die Welt des Yoga.",
     time: "Mi · 20:00 – 21:15",
     photo: "/images/class-namaste.jpg",
     alt: "Yogagruppe im Namasté, ruhige Atmosphäre",
-    grid: "md:col-span-5",
-    aspect: "aspect-[5/4]",
+    grid: "md:col-span-3",
+    aspect: "aspect-[4/5]",
   },
   {
     name: "Yoga Flow am Abend",
@@ -53,7 +62,7 @@ const COURSES: Course[] = [
     time: "Do · 18:00 – 19:15",
     photo: "/images/isabell-forwardbend.jpg",
     alt: "Isabell in der Vorbeuge im warmen Abendlicht",
-    grid: "md:col-span-4",
+    grid: "md:col-span-3",
     aspect: "aspect-[4/5]",
   },
   {
@@ -62,7 +71,7 @@ const COURSES: Course[] = [
     time: "1. + 3. Do · 18:00 – 19:15",
     photo: "/images/pose-3.jpg",
     alt: "Ruhige, bodennahe Yin-Yoga-Haltung bei gedämpftem Licht",
-    grid: "md:col-span-4",
+    grid: "md:col-span-3",
     aspect: "aspect-[4/5]",
   },
   {
@@ -71,17 +80,8 @@ const COURSES: Course[] = [
     time: "Fr · 9:30 – 10:45",
     photo: "/images/pose-1.jpg",
     alt: "Sanfte Yoga-Dehnung im Morgenlicht",
-    grid: "md:col-span-4",
+    grid: "md:col-span-3",
     aspect: "aspect-[4/5]",
-  },
-  {
-    name: "Yoga & Pilates",
-    blurb: "Die Kraft des Pilates trifft auf die Weite des Yoga – stärkend, dehnend, entspannend.",
-    time: "1. Mo im Monat · 19:00 – 20:15",
-    photo: yogaPilates.url,
-    alt: "Isabell im seitlichen Unterarmstütz auf der Yogamatte",
-    grid: "md:col-span-12",
-    aspect: "aspect-[4/3] md:aspect-[21/9]",
   },
 ];
 
