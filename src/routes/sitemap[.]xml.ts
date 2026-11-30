@@ -15,6 +15,7 @@ const ENTRIES: SitemapEntry[] = [
   { path: "/kursplan", changefreq: "weekly", priority: "0.9" },
   { path: "/kurse/anfaengerkurs", changefreq: "monthly", priority: "0.8" },
   { path: "/kurse/soundbath", changefreq: "monthly", priority: "0.7" },
+  { path: "/kurse/yoga-pilates", changefreq: "monthly", priority: "0.7" },
   { path: "/kurse/beckenboden", changefreq: "monthly", priority: "0.7" },
   { path: "/kurse/privat-business", changefreq: "monthly", priority: "0.7" },
   { path: "/kurse/yoga-jga", changefreq: "monthly", priority: "0.7" },

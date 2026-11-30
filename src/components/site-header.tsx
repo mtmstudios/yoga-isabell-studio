@@ -20,6 +20,7 @@ const NAV: NavItem[] = [
       { label: "Anfängerkurs", href: "/kurse/anfaengerkurs" },
       { label: "Soundbath Meditation", href: "/kurse/soundbath" },
       { label: "Beckenboden Yoga", href: "/kurse/beckenboden" },
+      { label: "Yoga & Pilates", href: "/kurse/yoga-pilates" },
       { label: "Privatstunde & Business Yoga", href: "/kurse/privat-business" },
       { label: "Yoga-JGA", href: "/kurse/yoga-jga" },
       { label: "Mother Blessing", href: "/kurse/motherblessing" },

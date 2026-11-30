@@ -29,6 +29,7 @@ import { Route as KurseMotherblessingRouteImport } from './routes/kurse.motherbl
 import { Route as KursePrivatBusinessRouteImport } from './routes/kurse.privat-business'
 import { Route as KurseSoundbathRouteImport } from './routes/kurse.soundbath'
 import { Route as KurseYogaJgaRouteImport } from './routes/kurse.yoga-jga'
+import { Route as KurseYogaPilatesRouteImport } from './routes/kurse.yoga-pilates'
 import { Route as Char91DotmcpChar93InvokeToolToolRouteImport } from './routes/[.mcp]/invoke-tool/$tool'
 import { Route as ApiPublicFormSubmitRouteImport } from './routes/api/public/form-submit'
 
@@ -134,6 +135,11 @@ const KurseYogaJgaRoute = KurseYogaJgaRouteImport.update({
   path: '/kurse/yoga-jga',
   getParentRoute: () => rootRouteImport,
 } as any)
+const KurseYogaPilatesRoute = KurseYogaPilatesRouteImport.update({
+  id: '/kurse/yoga-pilates',
+  path: '/kurse/yoga-pilates',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const Char91DotmcpChar93InvokeToolToolRoute =
   Char91DotmcpChar93InvokeToolToolRouteImport.update({
     id: '/.mcp/invoke-tool/$tool',
@@ -167,6 +173,7 @@ export interface FileRoutesByFullPath {
   '/kurse/privat-business': typeof KursePrivatBusinessRoute
   '/kurse/soundbath': typeof KurseSoundbathRoute
   '/kurse/yoga-jga': typeof KurseYogaJgaRoute
+  '/kurse/yoga-pilates': typeof KurseYogaPilatesRoute
   '/.mcp/invoke-tool/$tool': typeof Char91DotmcpChar93InvokeToolToolRoute
   '/api/public/form-submit': typeof ApiPublicFormSubmitRoute
 }
@@ -191,6 +198,7 @@ export interface FileRoutesByTo {
   '/kurse/privat-business': typeof KursePrivatBusinessRoute
   '/kurse/soundbath': typeof KurseSoundbathRoute
   '/kurse/yoga-jga': typeof KurseYogaJgaRoute
+  '/kurse/yoga-pilates': typeof KurseYogaPilatesRoute
   '/.mcp/invoke-tool/$tool': typeof Char91DotmcpChar93InvokeToolToolRoute
   '/api/public/form-submit': typeof ApiPublicFormSubmitRoute
 }
@@ -216,6 +224,7 @@ export interface FileRoutesById {
   '/kurse/privat-business': typeof KursePrivatBusinessRoute
   '/kurse/soundbath': typeof KurseSoundbathRoute
   '/kurse/yoga-jga': typeof KurseYogaJgaRoute
+  '/kurse/yoga-pilates': typeof KurseYogaPilatesRoute
   '/.mcp/invoke-tool/$tool': typeof Char91DotmcpChar93InvokeToolToolRoute
   '/api/public/form-submit': typeof ApiPublicFormSubmitRoute
 }
@@ -242,6 +251,7 @@ export interface FileRouteTypes {
     | '/kurse/privat-business'
     | '/kurse/soundbath'
     | '/kurse/yoga-jga'
+    | '/kurse/yoga-pilates'
     | '/.mcp/invoke-tool/$tool'
     | '/api/public/form-submit'
   fileRoutesByTo: FileRoutesByTo
@@ -266,6 +276,7 @@ export interface FileRouteTypes {
     | '/kurse/privat-business'
     | '/kurse/soundbath'
     | '/kurse/yoga-jga'
+    | '/kurse/yoga-pilates'
     | '/.mcp/invoke-tool/$tool'
     | '/api/public/form-submit'
   id:
@@ -290,6 +301,7 @@ export interface FileRouteTypes {
     | '/kurse/privat-business'
     | '/kurse/soundbath'
     | '/kurse/yoga-jga'
+    | '/kurse/yoga-pilates'
     | '/.mcp/invoke-tool/$tool'
     | '/api/public/form-submit'
   fileRoutesById: FileRoutesById
@@ -315,6 +327,7 @@ export interface RootRouteChildren {
   KursePrivatBusinessRoute: typeof KursePrivatBusinessRoute
   KurseSoundbathRoute: typeof KurseSoundbathRoute
   KurseYogaJgaRoute: typeof KurseYogaJgaRoute
+  KurseYogaPilatesRoute: typeof KurseYogaPilatesRoute
   Char91DotmcpChar93InvokeToolToolRoute: typeof Char91DotmcpChar93InvokeToolToolRoute
   ApiPublicFormSubmitRoute: typeof ApiPublicFormSubmitRoute
 }
@@ -461,6 +474,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof KurseYogaJgaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/kurse/yoga-pilates': {
+      id: '/kurse/yoga-pilates'
+      path: '/kurse/yoga-pilates'
+      fullPath: '/kurse/yoga-pilates'
+      preLoaderRoute: typeof KurseYogaPilatesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/.mcp/invoke-tool/$tool': {
       id: '/.mcp/invoke-tool/$tool'
       path: '/.mcp/invoke-tool/$tool'
@@ -500,6 +520,7 @@ const rootRouteChildren: RootRouteChildren = {
   KursePrivatBusinessRoute: KursePrivatBusinessRoute,
   KurseSoundbathRoute: KurseSoundbathRoute,
   KurseYogaJgaRoute: KurseYogaJgaRoute,
+  KurseYogaPilatesRoute: KurseYogaPilatesRoute,
   Char91DotmcpChar93InvokeToolToolRoute: Char91DotmcpChar93InvokeToolToolRoute,
   ApiPublicFormSubmitRoute: ApiPublicFormSubmitRoute,
 }
