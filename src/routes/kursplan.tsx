@@ -73,7 +73,7 @@ const SCHEDULE: Slot[] = [
   { day: "Mittwoch", time: "20:00 – 21:15", name: "Vinyasa Yoga für Anfänger", teacher: "Isabell" },
   { day: "Donnerstag", time: "18:00 – 19:15", name: "Yoga Flow am Abend", teacher: "Stephie" },
   { day: "Donnerstag", time: "18:00 – 19:15", name: "Yin Yoga", teacher: "Stephie", note: "1. + 3. Do im Monat" },
-  { day: "Montag", time: "19:00 – 20:15", name: "Yoga & Pilates", teacher: "Isabell", note: "1. Mo im Monat" },
+  { day: "Montag", time: "19:00 – 20:15", name: "Yoga & Pilates", teacher: "Lara", note: "1. Mo im Monat" },
   { day: "Freitag", time: "9:30 – 10:45", name: "Yoga Sanft", teacher: "Isabell" },
 ];
 
