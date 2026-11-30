@@ -189,11 +189,11 @@ function KursplanPage() {
         <div className="mt-10 divide-y divide-ink/10 border-y border-ink/10">
           {SCHEDULE.map((s, i) => (
             <Reveal key={`${s.day}-${s.name}`} delay={0.04 * i}>
-              <div className="grid grid-cols-[7rem_1fr] items-baseline gap-x-6 gap-y-2 py-6 md:grid-cols-[10rem_8rem_1fr_10rem] md:py-7">
+              <div className="grid grid-cols-[7rem_1fr] items-baseline gap-x-6 gap-y-2 py-6 md:grid-cols-[10rem_11rem_1fr_10rem] md:py-7">
                 <span className="text-[0.78rem] uppercase tracking-[0.22em] text-clay">
                   {s.day}
                 </span>
-                <span className="font-display text-[1.2rem] text-ink md:text-[1.35rem]">
+                <span className="whitespace-nowrap font-display text-[1.2rem] text-ink md:text-[1.35rem]">
                   {s.time}
                 </span>
                 <span className="col-span-2 font-display text-[1.4rem] leading-[1.2] text-ink md:col-span-1 md:text-[1.6rem]">
