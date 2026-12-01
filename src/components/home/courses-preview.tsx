@@ -39,7 +39,7 @@ const COURSES: Course[] = [
     aspect: "aspect-[5/4]",
   },
   {
-    name: "Yoga & Pilates",
+    name: "Pilates x Yoga",
     blurb: "Die Kraft des Pilates trifft auf die Weite des Yoga – stärkend, dehnend, entspannend.",
     time: "1. Mo im Monat · 19:00 – 20:15",
     photo: yogaPilates.url,
