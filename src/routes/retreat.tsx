@@ -311,8 +311,8 @@ function RetreatPage() {
 
         <div className="mt-14 grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-12">
           {[
-            { type: "Doppelzimmer", price: "619 €" },
-            { type: "Einzelzimmer", price: "739 €" },
+            { type: "Doppelzimmer", price: "619 €", note: "bei Doppelzimmerbelegung" },
+            { type: "Einzelzimmer", price: "739 €", note: "bei Einzelzimmerbelegung" },
           ].map((p, i) => (
             <Reveal key={p.type} delay={0.05 * i}>
               <div className="rounded-md border border-bone/15 p-7">
@@ -321,7 +321,7 @@ function RetreatPage() {
                 </p>
                 <p className="mt-3 font-display text-[2.4rem] leading-none text-bone">
                   {p.price}{" "}
-                  <span className="font-sans text-[1rem] text-bone-muted">zzgl. Kurtaxe</span>
+                  <span className="font-sans text-[1rem] text-bone-muted">zzgl. Kurtaxe {p.note}</span>
                 </p>
                 <p className="mt-3 text-bone-muted">
                   2 Übernachtungen · Halbpension · 6 Yoga-Einheiten · Wellness
