@@ -321,7 +321,7 @@ function RetreatPage() {
                 </p>
                 <p className="mt-3 font-display text-[2.4rem] leading-none text-bone">
                   {p.price}{" "}
-                  <span className="font-sans text-[1rem] text-bone-muted">zzgl. Kurtaxe<br />{p.note}</span>
+                  <span className="font-sans text-[1rem] text-bone-muted">pro Person zzgl. Kurtaxe<br />{p.note}</span>
                 </p>
                 <p className="mt-3 text-bone-muted">
                   2 Übernachtungen · Halbpension · 6 Yoga-Einheiten · Wellness
