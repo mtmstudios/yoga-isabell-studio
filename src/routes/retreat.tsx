@@ -176,10 +176,9 @@ function RetreatPage() {
           </p>
         </Reveal>
         <Reveal delay={0.15}>
-          <Link to="/kontakt" className="mt-4 inline-flex items-center gap-3 rounded-pill border border-clay/40 bg-clay/5 px-4 py-2 text-[0.78rem] uppercase tracking-[0.22em] text-clay transition-colors hover:bg-clay/10">
-            <span aria-hidden className="h-1 w-1 rotate-45 bg-clay" />
-            26. – 28. November 2027 · Jetzt über Kontaktformular buchen
-          </Link>
+          <CTA asChild className="mt-4">
+            <Link to="/kontakt">26. – 28. November 2027 · Jetzt über Kontaktformular buchen</Link>
+          </CTA>
         </Reveal>
       </Section>
 
