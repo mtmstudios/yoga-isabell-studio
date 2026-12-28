@@ -16,12 +16,8 @@ const FAQ = [
     a: "Die 10er-Karte ist 6 Monate gültig, die 5er-Karte 3 Monate.",
   },
   {
-    q: "Kann ich mit Wellhub teilnehmen?",
-    a: "Ja, Yoga mit Isabell ist Partner von Wellhub.",
-  },
-  {
-    q: "Wie kann ich bezahlen?",
-    a: "Überweisung oder in bar vor Ort.",
+    q: "Mit welchen Fitnessanbietern seid Ihr Partner?",
+    a: "Yoga mit Isabell ist Partner von Wellhub, Epassi und Urban Sports Club Firmenfitness.",
   },
   {
     q: "Gibt es Gutscheine?",
@@ -36,9 +32,11 @@ export const Route = createFileRoute("/preise")({
       {
         name: "description",
         content:
-          "Probestunde, Einzelstunde, 10er- und 5er-Karte, Privatstunde und Gutscheine. Partner von Wellhub.",
+          "Probestunde, Einzelstunde, 10er- und 5er-Karte, Privatstunde und Gutscheine. Partner von Wellhub, Epassi und Urban Sports Club Firmenfitness.",
       },
       { property: "og:title", content: "Preise — Yoga mit Isabell" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       {
         property: "og:description",
         content: "Faire, einfache Preise für offene Kurse und Privatstunden.",
@@ -54,9 +52,9 @@ type Row = { name: string; meta?: string; price: string };
 
 const OPEN_CLASSES: Row[] = [
   { name: "Probestunde", price: "10 €" },
-  { name: "Einzelstunde", price: "15 €" },
-  { name: "10er-Karte", meta: "6 Monate gültig", price: "130 €" },
-  { name: "5er-Karte", meta: "3 Monate gültig", price: "70 €" },
+  { name: "Einzelstunde", price: "17 €" },
+  { name: "10er-Karte", meta: "6 Monate gültig", price: "135 €" },
+  { name: "5er-Karte", meta: "3 Monate gültig", price: "75 €" },
 ];
 
 function PriceList({ title, rows }: { title: string; rows: Row[] }) {
@@ -119,7 +117,7 @@ function PreisePage() {
           </Reveal>
 
           <Reveal delay={0.15}>
-            <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2">
+            <div className="mt-10">
               <div>
                 <p className="text-[0.72rem] uppercase tracking-[0.22em] text-clay">
                   Yoga-Gutschein
@@ -128,21 +126,13 @@ function PreisePage() {
                   Jeder Betrag möglich. Eine kleine Auszeit zum Verschenken.
                 </p>
               </div>
-              <div>
-                <p className="text-[0.72rem] uppercase tracking-[0.22em] text-clay">
-                  Zahlung
-                </p>
-                <p className="mt-3 text-taupe">
-                  Überweisung oder in bar vor Ort.
-                </p>
-              </div>
             </div>
           </Reveal>
 
           <Reveal delay={0.2}>
             <p className="mt-12 inline-flex items-center gap-3 rounded-pill border border-ink/15 px-4 py-2 text-[0.78rem] uppercase tracking-[0.22em] text-ink/70">
-              <span aria-hidden className="h-1 w-1 rotate-45 bg-clay" />
-              Partner von Wellhub
+              <span aria-hidden className="h-1 w-1 shrink-0 rotate-45 bg-clay" />
+              Partner von Wellhub, Epassi und Urban Sports Club Firmenfitness
             </p>
           </Reveal>
 

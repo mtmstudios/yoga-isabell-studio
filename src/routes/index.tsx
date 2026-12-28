@@ -29,7 +29,7 @@ const FAQ = [
   },
   {
     q: "Was kostet eine Probestunde?",
-    a: "Die Probestunde kostet 10 €, eine Einzelstunde 15 €. Dazu gibt es eine 5er-Karte (70 €) und eine 10er-Karte (130 €). Wir sind Partner von Wellhub.",
+    a: "Die Probestunde kostet 10 €, eine Einzelstunde 17 €. Dazu gibt es eine 5er-Karte (75 €) und eine 10er-Karte (135 €). Wir sind Partner von Wellhub, Epassi und Urban Sports Club Firmenfitness.",
   },
   {
     q: "Welche Yogastile bietet Ihr an?",
@@ -56,6 +56,8 @@ export const Route = createFileRoute("/")({
           "Yoga Stuttgart, Yoga Stuttgart-Steinhaldenfeld, Yoga Bad Cannstatt, Vinyasa Yoga Stuttgart, Yoga Anfängerkurs Stuttgart, Rückenyoga, Beckenboden Yoga Stuttgart",
       },
       { property: "og:title", content: "Yoga mit Isabell — Komm zur Ruhe. Finde Deine Mitte." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       {
         property: "og:description",
         content: "Persönliches, kreatives und ganzheitliches Vinyasa Yoga in Stuttgart-Steinhaldenfeld.",
