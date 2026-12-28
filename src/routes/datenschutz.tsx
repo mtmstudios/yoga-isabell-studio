@@ -14,6 +14,8 @@ export const Route = createFileRoute("/datenschutz")({
           "Datenschutzerklärung von Yoga mit Isabell — Informationen zur Verarbeitung Deiner personenbezogenen Daten nach DSGVO.",
       },
       { name: "robots", content: "index,follow" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { property: "og:title", content: "Datenschutzerklärung — Yoga mit Isabell" },
       {
         property: "og:description",
@@ -253,24 +255,25 @@ function DatenschutzPage() {
                 .
               </P>
 
-              <H3>5.2 Eversports (Kursbuchung)</H3>
+              <H3>5.2 FYDDR (Kursbuchung)</H3>
               <P>
-                Zur Anzeige des Kursplans und zur Kursbuchung binde ich das
-                Widget des Buchungsdienstes Eversports (Eversports GmbH,
-                Wollzeile 1—3, 1010 Wien, Österreich) als iFrame ein. Beim
-                Laden des Widgets werden Zugriffsdaten (u.&nbsp;a. IP-Adresse)
-                an Eversports übermittelt. Wenn Du innerhalb des Widgets eine
-                Buchung vornimmst, gilt für diesen Vorgang die{" "}
+                Zur Anzeige des Kursplans und zur Kursbuchung binde ich den
+                Kurskalender von FYDDR (fyddr AG, Ludwig-Ganghofer-Straße 46,
+                82031 Grünwald, Deutschland) ein. Der Kalender wird von
+                go.fyddr.com geladen. Dabei erhält FYDDR technisch erforderliche
+                Zugriffsdaten, insbesondere Deine IP-Adresse. Für Buchungen und
+                die dabei verarbeiteten personenbezogenen Daten gelten die
+                Datenschutzhinweise von FYDDR. Weitere Informationen findest Du
+                in der{" "}
                 <a
-                  href="https://www.eversports.de/datenschutz"
+                  href="https://www.fyddr.com/datenschutz"
                   target="_blank"
                   rel="noreferrer"
                   className="hover:text-clay underline"
                 >
-                  Datenschutzerklärung von Eversports
+                  Datenschutzerklärung von FYDDR
                 </a>
-                . Rechtsgrundlage für die Einbindung ist Art. 6 Abs. 1 S. 1 lit.
-                b bzw. lit. f DSGVO (Bereitstellung der Buchungsmöglichkeit).
+                .
               </P>
 
               <H3>5.3 Wellhub</H3>

@@ -1,6 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import yogaPilates from "@/assets/yoga-pilates.jpeg.asset.json";
-import { useState } from "react";
 import { PageHeader } from "@/components/page-header";
 import { Section } from "@/components/section";
 import { Reveal } from "@/components/reveal";
@@ -9,16 +8,16 @@ import { Eyebrow } from "@/components/eyebrow";
 import { DisplayHeading } from "@/components/display-heading";
 import { Photo } from "@/components/photo";
 import { Faq } from "@/components/faq";
-import { ExternalLink, Loader2 } from "lucide-react";
+import { ExternalLink } from "lucide-react";
+import { FyddrCalendar, FYDDR_CALENDAR_URL } from "@/components/fyddr-calendar";
 
-const EVERSPORTS_URL =
-  "https://www.eversports.de/org/widget/af46cfd1-5707-4169-bbf6-1037847bafa6?venueId=3cf8ca96-4a54-4de0-88a0-7af7df47b48e";
+
 
 
 const FAQ = [
   {
     q: "Muss ich mich für die offenen Stunden anmelden?",
-    a: "Bitte buche Deinen Platz über meinen Buchungskalender Eversports. Die Gruppen sind klein (max. 12 Personen), daher lohnt sich frühzeitiges Reservieren.",
+    a: "Bitte buche Deinen Platz über meinen Buchungskalender FYDDR. Die Gruppen sind klein (max. 12 Personen), daher lohnt sich frühzeitiges Reservieren.",
   },
   {
     q: "Kann ich jederzeit in einen Kurs einsteigen?",
@@ -47,6 +46,8 @@ export const Route = createFileRoute("/kursplan")({
         content:
           "Wöchentlicher Kursplan und ausführliche Kursbeschreibungen — Rückenyoga, Vinyasa, Yin, Yoga Sanft. Einstieg jederzeit möglich.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { property: "og:title", content: "Kursplan — Yoga mit Isabell" },
       {
         property: "og:description",
@@ -130,7 +131,6 @@ const COURSES: Course[] = [
 ];
 
 function KursplanPage() {
-  const [loaded, setLoaded] = useState(false);
   return (
 
     <>
@@ -150,7 +150,7 @@ function KursplanPage() {
             </DisplayHeading>
           </div>
           <CTA asChild variant="ghost" size="sm">
-            <a href={EVERSPORTS_URL} target="_blank" rel="noreferrer">
+            <a href={FYDDR_CALENDAR_URL} target="_blank" rel="noreferrer">
               In neuem Tab öffnen
               <ExternalLink size={14} strokeWidth={1.4} />
             </a>
@@ -158,26 +158,7 @@ function KursplanPage() {
         </Reveal>
 
         <Reveal delay={0.1}>
-          <div className="relative overflow-hidden rounded-md border border-ink/10 bg-bone/40">
-            {!loaded && (
-              <div className="absolute inset-0 z-10 flex items-center justify-center bg-bone/60 backdrop-blur-sm">
-                <div className="flex items-center gap-3 text-taupe">
-                  <Loader2 size={18} className="animate-spin text-clay" />
-                  <span className="text-[0.85rem] uppercase tracking-[0.22em]">
-                    Kursplan wird geladen…
-                  </span>
-                </div>
-              </div>
-            )}
-            <iframe
-              src={EVERSPORTS_URL}
-              title="Eversports Kursplan — Yoga mit Isabell"
-              className="block h-[min(82vh,1100px)] w-full border-0"
-              loading="lazy"
-              onLoad={() => setLoaded(true)}
-              allow="payment"
-            />
-          </div>
+          <FyddrCalendar />
         </Reveal>
       </Section>
 

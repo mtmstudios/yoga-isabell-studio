@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHeader } from "@/components/page-header";
 import { Section } from "@/components/section";
 import { Reveal } from "@/components/reveal";
@@ -27,7 +27,7 @@ const FAQ = [
   },
   {
     q: "Wann ist der nächste Termin?",
-    a: "Der nächste Soundbath findet am Donnerstag, 21.01.2027 von 20:00 bis 21:30 Uhr statt und kostet 29 €. Du kannst Dich direkt über Eversports anmelden.",
+    a: "Der nächste Soundbath findet am Donnerstag, 21.01.2027 von 20:00 bis 21:30 Uhr statt und kostet 29 €. Du kannst Dich direkt über FYDDR anmelden.",
   },
 
 ];
@@ -41,6 +41,8 @@ export const Route = createFileRoute("/kurse/soundbath")({
         content:
           "Klangschalen, Gongs und sanfte Vibrationen — Tiefenentspannung wie eine Massage für die Seele.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { property: "og:title", content: "Soundbath Meditation mit Jasmin" },
       {
         property: "og:description",
@@ -120,13 +122,9 @@ function SoundbathPage() {
 
             <div className="mt-6">
               <CTA asChild variant="primary">
-                <a
-                  href="https://www.eversports.de/org/activity/ab8b243a-677f-479d-b904-f2e75cb3e9f6"
-                  target="_blank"
-                  rel="noreferrer"
-                >
+                <Link to="/buchen">
                   Jetzt buchen
-                </a>
+                </Link>
               </CTA>
             </div>
           </div>
