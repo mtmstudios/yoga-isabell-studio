@@ -1,6 +1,7 @@
 import { Facebook, Instagram, Mail, MapPin, Phone } from "lucide-react";
 import { LotusOutline } from "./lotus-mark";
 import paretoLogo from "@/assets/pareto-systems.png.asset.json";
+import { FitnessPartners } from "./fitness-partners";
 
 const NAV = [
   { label: "Home", href: "/" },
@@ -43,7 +44,9 @@ export function SiteFooter() {
               Klein <em className="text-clay not-italic">·</em> fein. Yoga in{" "}
               <em className="italic text-clay">Stuttgart-Steinhaldenfeld</em>.
             </p>
-            <p className="mt-6 text-sm text-bone-muted">Partner von Wellhub, Epassi und Urban Sports Club Firmenfitness.</p>
+            <div className="mt-6 text-bone-muted">
+              <FitnessPartners />
+            </div>
           </div>
 
           {/* Navigation */}

@@ -5,6 +5,7 @@ import { Reveal } from "@/components/reveal";
 
 import { CTA } from "@/components/cta";
 import { Faq } from "@/components/faq";
+import { FitnessPartners } from "@/components/fitness-partners";
 
 const FAQ = [
   {
@@ -130,10 +131,9 @@ function PreisePage() {
           </Reveal>
 
           <Reveal delay={0.2}>
-            <p className="mt-12 inline-flex items-center gap-3 rounded-pill border border-ink/15 px-4 py-2 text-[0.78rem] uppercase tracking-[0.22em] text-ink/70">
-              <span aria-hidden className="h-1 w-1 shrink-0 rotate-45 bg-clay" />
-              Partner von Wellhub, Epassi und Urban Sports Club Firmenfitness
-            </p>
+            <div className="mt-12 text-ink/70">
+              <FitnessPartners />
+            </div>
           </Reveal>
 
           <Reveal delay={0.25} className="mt-12">
